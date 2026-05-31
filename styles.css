@@ -26,8 +26,46 @@
     --border: #2A2d3A;
 
 }
+.header{
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+
+.span{
+    display: flex;
+    justify-content: center;
+    
+}
+.button{
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    border: var(--border);
+    cursor: pointer;
+    color: var(--text-primary);
+    background-color: var(--border);
+    
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+}
+
 
 body {
     background-color: var(--bg-main);
     color: var(--text-primary);
 }
+
+
