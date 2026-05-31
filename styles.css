@@ -1,0 +1,15 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-main: #12131a;
+    --bg-textarea: #1c1f2a;
+    
+    --text-primary:#f2f2f7;
+    --text-seconday: #b4b7c9;
+
+}
+
