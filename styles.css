@@ -2,6 +2,12 @@
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
+    font-family: "mifuente" ;
+    }
+
+@font-face {
+    font-family: mifuente;
+    src: url(./SpaceGrotesk-VariableFont_wght.ttf);
 }
 
 :root {
@@ -21,3 +27,7 @@
 
 }
 
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+}

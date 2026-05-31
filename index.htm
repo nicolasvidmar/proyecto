@@ -5,41 +5,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Character Counter</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <main class="container">
         <header class="header">
             <div class="logo">
-                <div class="logo-icon"></div>
+                <div class="logo-icon">
+                </div>
                 <span>Character Counter</span>
             </div>
             <button class="button">☼</button>
         </header>
         <section class="hero">
-            <h1>Analyze your text in real-time.</h1>
-            
-            <textarea placeholder="Start typing...">Design is the silent ambassador of your brand. Simplicity is key to effective communication, creating clarity in every interaction. A great design transforms complex ideas into elegant solutions, making them easy to understand. It blends aesthetics and functionality seamlessly.</textarea>
+            <h1>
+                <span class="1">Analyze your text</span>
+                <span class="2">in real-time.</span>
+            </h1>
+
+            <textarea
+                placeholder="Start typing...">Design is the silent ambassador of your brand. Simplicity is key to effective communication, creating clarity in every interaction. A great design transforms complex ideas into elegant solutions, making them easy to understand. It blends aesthetics and functionality seamlessly.</textarea>
             <div>
                 <label>
-                  <input type="checkbox"> Exclude Spaces
+                    <input type="checkbox"> Exclude Spaces
                 </label>
-                <label> 
-                  <input type="checkbox"> Set Character Limit
-                </label>    
+                <label>
+                    <input type="checkbox"> Set Character Limit
+                </label>
                 <div>
-                 <p>Approx. reading time: &lt 1 minute </p>
+                    <p>Approx. reading time: &lt 1 minute </p>
                 </div>
             </div>
         </section>
 
-                
+        <section class="metrics">
+            <article class="card purple">
+                <h2>278</h2>
+                <p>Total Characters</p>
+            </article>
+            <article class="card orange">
+                <h2>39</h2>
+                <p>Word Count</p>
+            </article>
+            <article class="card coral">
+                <h2>04</h2>
+                <p>Sentence Count</p>
+            </article>
+
+        </section>
+
+        <section>
+            <h3>Letter Density</h3>
+            <div class="item">
+                <span>E</span>
+                <progress value="40" max="100"></progress>
+                <span>40 (16.06%)</span>
+            </div>
+            <div class="item">
+                <span>I</span>
+                <progress value="29" max="100"></progress>
+                <span>29 (11.65%)</span>
+            </div>
+            <div class="item">
+                <span>T</span>
+                <progress value="28" max="100"></progress>
+                <span>28 (11.24%)</span>
+            </div>
+            <div class="item">
+                <span>O</span>
+                <progress value="22" max="100"></progress>
+                <span>22 (8.84%)</span>
+            </div>
+            <div class="item">
+                <span>E</span>
+                <progress value="21" max="100"></progress>
+                <span>21 (8.43%)</span>
+            </div>
+
+        </section>
+
+
     </main>
 </body>
 
