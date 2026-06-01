@@ -195,7 +195,7 @@ section h3 {
 .item {
   padding: 0 20px;
   display: grid;
-  grid-template-columns: 20px 1fr auto; /* letra | barra | porcentaje */
+  grid-template-columns: 20px 1fr auto; 
   align-items: center;
   gap: 12px;
   margin-bottom: 10px;
@@ -233,9 +233,38 @@ progress::-webkit-progress-value {
   color: var(--text-primary);
 }
 
+
 body {
     background-color: var(--bg-main);
     color: var(--text-primary);
 }
 
+@media (max-width: 600px) {
+  .l1,.l2{
+    font-size: 32px;
+  }
 
+  .textarea-wrapper textarea {
+    height: 120px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .reading-time {
+    margin-left: 0;
+    align-self: flex-end;
+  }
+
+  .metrics {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
